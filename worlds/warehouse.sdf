@@ -1,0 +1,195 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="warehouse">
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- LEFT WALL -->
+    <model name="wall_left">
+      <static>true</static>
+      <pose>-5 0 1 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><box><size>0.2 8 2</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.2 8 2</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- RIGHT WALL -->
+    <model name="wall_right">
+      <static>true</static>
+      <pose>5 0 1 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><box><size>0.2 8 2</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.2 8 2</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- FRONT WALL -->
+    <model name="wall_front">
+      <static>true</static>
+      <pose>0 4 1 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><box><size>10 0.2 2</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>10 0.2 2</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- BACK WALL -->
+    <model name="wall_back">
+      <static>true</static>
+      <pose>0 -4 1 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><box><size>10 0.2 2</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>10 0.2 2</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- SHELF 1 -->
+    <model name="shelf_1">
+      <static>true</static>
+      <pose>-2 0 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><box><size>0.8 2 1.2</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 2 1.2</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- SHELF 2 -->
+    <model name="shelf_2">
+      <static>true</static>
+      <pose>0 0 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><box><size>0.8 2 1.2</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 2 1.2</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- SHELF 3 -->
+    <model name="shelf_3">
+      <static>true</static>
+      <pose>2 0 0.6 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><box><size>0.8 2 1.2</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 2 1.2</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- STATION A -->
+    <model name="station_A">
+      <static>true</static>
+      <pose>-4 -3 0.05 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- STATION B -->
+    <model name="station_B">
+      <static>true</static>
+      <pose>-2 -3 0.05 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- STATION C -->
+    <model name="station_C">
+      <static>true</static>
+      <pose>0 -3 0.05 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- STATION D -->
+    <model name="station_D">
+      <static>true</static>
+      <pose>2 3 0.05 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- STATION E -->
+    <model name="station_E">
+      <static>true</static>
+      <pose>0 3 0.05 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- STATION F -->
+    <model name="station_F">
+      <static>true</static>
+      <pose>-2 3 0.05 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><cylinder><radius>0.3</radius><length>0.1</length></cylinder></geometry>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
