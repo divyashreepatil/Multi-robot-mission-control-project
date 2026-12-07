@@ -4,3 +4,16 @@ log/
 __pycache__/
 *.pyc
 .DS_Store
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# React
+node_modules/
+dashboard/node_modules/
+
+# Backend
+dashboard/warehouse-backend/venv/

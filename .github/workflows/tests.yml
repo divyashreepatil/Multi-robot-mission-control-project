@@ -1,0 +1,22 @@
+
+name: Run Tests
+
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: pip install flask flask-cors pytest
+
+      - name: Run API tests
+        working-directory: dashboard/warehouse-backend
+        run: python -m pytest tests/ -v
