@@ -1,4 +1,4 @@
-Multi-Robot Mission Control System
+**Multi-Robot Mission Control System**
 A ROS 2 and Gazebo based warehouse simulation where two TurtleBot3 robots work together in the environment. This project is about robot navigation, path planning, obstacle avoidance and simple warehouse mission management. It also includes a web dashboard to watch and control the system.
 
 GitHub Repository: https://github.com/divyashreepatil/Multi-robot-mission-control-project
