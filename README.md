@@ -358,6 +358,20 @@ To create a production build:
 ```bash
 npm run build
 ```
+Running the Frontend Dashboard
+
+Open a new terminal in VS Code and navigate to the dashboard folder:
+
+cd dashboard
+npm install
+npm run dev
+
+Once the frontend server starts, open the following URL in your browser:
+
+Frontend Dashboard: http://localhost:5173/
+
+Keep the frontend development server running while accessing the dashboard. <img width="940" height="474" alt="image" src="https://github.com/user-attachments/assets/7160189e-257d-425b-86b9-d8054fc7271a" />
+
 
 ## 11. Running Automated Tests
 
